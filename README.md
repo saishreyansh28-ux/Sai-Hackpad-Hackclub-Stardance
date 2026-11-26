@@ -20,10 +20,6 @@ A custom 3-key macropad built for Hack Club.
 - Fusion 360
 - QMK Firmware
 
-## Firmware
-
-The firmware source is available in the `firmware` folder.
-
 ## CAD
 
 The enclosure was designed in Fusion 360.
